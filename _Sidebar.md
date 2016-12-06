@@ -1,6 +1,6 @@
 # Seiten
 
-* [Wiki home] (/opendata-stuttgart/meta/wiki)
+* [Wiki home] (/Myrgued/sensor-instructions/wiki)
 * [Bezugsquellen Einzelteile] (/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)  
 * [Firmware einspielen] (/opendata-stuttgart/meta/wiki/Firmware-einspielen)
 * [Zusammenbau der Komponenten (Schaltung)] (/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
