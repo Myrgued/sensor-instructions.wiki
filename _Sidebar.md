@@ -5,7 +5,7 @@
 * [Firmware einspielen] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
 * [Zusammenbau der Komponenten (Schaltung)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
 * [Zusammenbau der Komponenten (Montage Einzelteile)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-* [Sensor-Konfiguration] (/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren)
+* [sensor configuration] (/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren)
 * [Eintrag in der Datenbank] (/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)
 * [Links (Grafiken, Sensor-Infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos)) 
 * [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
