@@ -1,38 +1,38 @@
-vorherige Seite: [Zusammenbau der Komponenten (Montage-Einzelteile)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)) - nächste Seite: [Eintrag in die Datenbank](/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)  
+previous page: [Zusammenbau der Komponenten (Montage-Einzelteile)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)) - nächste Seite: [Eintrag in die Datenbank](/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)  
 
 [Für alle, die einen fertig programmierten Sensor haben](#per-wificonfig)  
 [Für diejenigen, die ihre NodeMCU selber flashen](#im-software-sourcecode)  
 [Löschen der Konfiguration](#löschen-der-konfiguration)  
 [Ablaufschema der Konfiguration](#ablaufschema-der-konfiguration)
 
-### Per WifiConfig
+### WifiConfig
   
-[PC/Notebook (Windows)](#auf-pc--notebook-windows)  
-[PC/Notebook (MacOS)](#auf-pc--notebook-macos)  
-[Handy (Android)](#mit-dem-handy-android)  
+[PC / notebook (Windows)](#auf-pc--notebook-windows)  
+[PC / notebook (MacOS)](#auf-pc--notebook-macos)  
+[Mobile phone (Android)](#mit-dem-handy-android)  
   
-Wenn der Feinstaub-Sensor keine Verbindung zum vorkonfigurierten WLAN aufbauen kann, wird der Sensor selbst zum Hotspot. Der Name dieses Hotspots ist "Feinstaubsensor-_chipid_". Die Chip-ID sollte man bei dieser Gelegenheit gleich notieren, da diese für den Eintrag in der Sensor-Datenbank benötigt wird. Mit diesem Hotspot kann sich jedes WLAN-fähige Gerät (Tablet, Handy,...) verbinden.
+If the PM sensor can not connect to the preconfigured WLAN, the sensor itself becomes the hotspot. The name of this hotspot is "Feinstaubsensor-chipID". The chipID (number on yellow post-it) should be recorded on this occasion, as this is necessary for the entry in the sensor database. With this hotspot, any WLAN-enabled device (tablet, mobile phone, ...) can connect.
 
-#### Auf PC / Notebook (Windows)
-Für die Konfiguration sollte sich der Sensor am Besten in der Nähe des Routers befinden, damit das WLAN sicher erkannt wird. Nach der Konfiguration sollte der Sensor dann noch ca. eine halbe Stunde an diesem Ort aktiv bleiben, um sich mit evtl. vorhandenen Updates versorgen zu können.  
+#### PC / notebook (Windows)
+For the configuration, the sensor should be located near the router in order for the WiFi to be detected safely. After configuration, the sensor should then remain active for about half an hour at this location, in order to be able to supply itself with any available updates.  
   
-Bitte auf PCs/Notebooks mit Windows für die Konfiguration folgende Schritte durchführen:
-* Browser öffnen (dieser blockiert wohl manchmal, wenn keine Internet-Verbindung funktioniert)
-* danach den Sensor durch kurzes Herausziehen und Wiedereinstecken des Netzteils neu starten
-* ca. 1 Minute warten (manchmal braucht der Sensor etwas länger zum Starten)
-* PC/Notebook mit dem Hotspot "Feinstaubsensor-XXXXXX" verbinden, kurz warten bis die Verbindung hergestellt ist
-* Dann im Browser http://192.168.4.1/ öffnen und den Sensor konfigurieren, Konfiguration speichern
+For configuration on PC / notebook with Windows please follow these steps:
+* Open browser (if there is no internet connection, this sometimes blocks)
+* Restart the PM sensor by briefly withdrawing and reinserting power supply
+* Wait approx. 1 minute (sometimes sensor's start takes longer)
+* Connect PC / notebook to the hotspot "Feinstaubsensor-chipID", wait until connection is established
+* Browse http://192.168.4.1, configure the sensor, save configuration
   
-#### Auf PC / Notebook (MacOS)
-Wie bei Windows sollte sich der Sensor in der Nähe des Routers befinden, damit das WLAN sicher erkannt wird.
-Folgende Schritte durchführen:
-* Sensor durch kurzes Herausziehen und Wiedereinstecken des Netzteils neu starten
-* ca. 1 Minute warten (manchmal braucht der Sensor etwas länger zum Starten)
-* PC/Notebook mit dem Hotspot "Feinstaubsensor-XXXXXX" verbinden, kurz warten bis die Verbindung hergestellt ist
-* Nach dem Herstellen der Verbindung sollte sich automatisch ein Fenster mit der Konfigurations-Seite des Sensors öffnen. Dort den Sensor konfigurieren und die Konfiguration speichern.
+#### PC / Notebook (MacOS)
+As with Windows, the sensor should be close to the router so that WiFi is detected securely.
+Carry out the following steps:
+* Restart the PM sensor by briefly withdrawing and reinserting power supply
+* Wait approx. 1 minute (sometimes sensor's start takes longer)
+* Connect PC / notebook to the hotspot "Feinstaubsensor-chipID", wait until connection is established
+* After a connection has been established, a window with the sensor's configuration page should automatically open. Configure the sensor, save configuration.
   
-#### Mit dem Handy (Android)
-Unter Android sieht dies z.B. so aus:  
+#### Mobile phone (Android)
+For Android, like this:  
 Über den Status Bar:  
 ![Android WLAN über Taskbar](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Auswahl%201.png)  
   
