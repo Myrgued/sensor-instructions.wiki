@@ -1,8 +1,8 @@
 next page: [Bezugsquellen Einzelteile](/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)
 
-# Citizen Science network for measuring particulate matter
+# Our goal
 
-Our goal is to build up a network for measuring particulate matter (pm 10.0 / 2.5). The DIY PM sensor sends its measured values to a central server via "Freifunk" or via any other WiFi, in order to obtain a better data coverage of the PM load of our environment. http://luftdaten.info/
+Our goal is to build up a citizen science network for measuring particulate matter (pm 10.0 / 2.5). The DIY PM sensor sends its measured values to a central server via "Freifunk" or via any other WiFi, in order to obtain a better data coverage of the PM load of our environment. http://luftdaten.info/
   
 # Content 
 
