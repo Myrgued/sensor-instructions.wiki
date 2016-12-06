@@ -1,10 +1,10 @@
 next page: [Bezugsquellen Einzelteile](/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)
 
-# AIM
+# Citizen Science network for measuring particulate matter
 
 Our goal is to build up a network for measuring particulate matter (pm 10.0 / 2.5). The DIY PM sensor sends its measured values to a central server via "Freifunk" or via any other WiFi, in order to obtain a better data coverage of the PM load of our environment. http://luftdaten.info/
   
-# CONTENT  
+# Content 
 
 * [Bezugsquellen Einzelteile] (/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)  
 * [Firmware einspielen] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
@@ -19,11 +19,12 @@ Our goal is to build up a network for measuring particulate matter (pm 10.0 / 2.
 * [Studien] (/Myrgued/sensor-instructions/wiki/Studien)
 * [ähnliche Projekte] (/Myrgued/sensor-instructions/wiki/%C3%A4hnliche-Projekte)
 
-# STATUS
+# Status
 
 ->  https://github.com/opendata-stuttgart/meta/issues
 
-# ELECTRONICS REQUIRED FOR BUILDING A SENSOR
+# Required electronics
+
 * ESP8266 (WLAN, Prozessor)  
 * ~~PPD42NS (Feinstaub messen)~~  
 * SDS011 (Feinstaub messen), ersetzt PPD42NS da bessere Ergebnisse  
@@ -31,11 +32,13 @@ Our goal is to build up a network for measuring particulate matter (pm 10.0 / 2.
 * Spannungsregelung (3.3V & 5V)
 * Kleinkram (Käbelchen, Stecker, Lochrasterplatine, Breadboard, ...)
 
-# OPTIONALLY
+# Optionally
+
 * DHT22/SHTxx o.ä. (Temperatur & Luftfeuchtigkeit)
 * BMP180 (Luftdruck, Temperatur(?), Feuchtigkeit(?))
 * MQ135 (Gas-Messung (CO2, etc))
 
-# FOR PROGRAMMING
+# For programming
+
 * FTDI (3.3V/5V Quelle aus USB + Serial)
 
