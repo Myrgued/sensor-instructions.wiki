@@ -11,7 +11,7 @@ es gibt noch zu wenig medizinische Auswertungen, um eine relevante aussage zu tr
 Grenzwert für Stuttgart ist noch nicht festgeschrieben. Soll dort der PM2,5 werden.
 
 ###Link für Wiki an die Teilnehmer verschickt
-https://github.com/opendata-stuttgart/meta/wiki --> dann kann das Protokoll nachgelesen werden und dort sind auch die weiteren Seiten, Links und viele Daten
+https://github.com/Myrgued/sensor-instructions/wiki --> dann kann das Protokoll nachgelesen werden und dort sind auch die weiteren Seiten, Links und viele Daten
 
 ###Link für aktuelle Werte angeschaut
 http://www.mnz.lubw.baden-wuerttemberg.de/messwerte/s-an/s-an.htm

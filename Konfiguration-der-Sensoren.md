@@ -1,4 +1,4 @@
-vorherige Seite: [Zusammenbau der Komponenten (Montage-Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)) - nächste Seite: [Eintrag in die Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)  
+vorherige Seite: [Zusammenbau der Komponenten (Montage-Einzelteile)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)) - nächste Seite: [Eintrag in die Datenbank](/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)  
 
 [Für alle, die einen fertig programmierten Sensor haben](#per-wificonfig)  
 [Für diejenigen, die ihre NodeMCU selber flashen](#im-software-sourcecode)  

@@ -1,4 +1,4 @@
-vorherige Seite: [Studien](/opendata-stuttgart/meta/wiki/Studien)  
+vorherige Seite: [Studien](/Myrgued/sensor-instructions/wiki/Studien)  
   
 Liste ähnlicher Projekte zur Messung der Luftbelastung  
   

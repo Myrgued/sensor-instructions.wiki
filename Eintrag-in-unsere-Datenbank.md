@@ -1,4 +1,4 @@
-vorherige Seite: [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren) - nächste Seite: [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos))  
+vorherige Seite: [Sensor-Konfiguration](/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren) - nächste Seite: [Links (Grafiken, Sensor-Infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos))  
 
 ## Eintrag in unsere Datenbank
 

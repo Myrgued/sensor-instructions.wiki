@@ -1,4 +1,4 @@
-vorherige Seite: [Pinout NodeMCU v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3) - nächste Seite: [Studien](/opendata-stuttgart/meta/wiki/Studien)  
+vorherige Seite: [Pinout NodeMCU v2, v3](/Myrgued/sensor-instructions/wiki/Pinouts-NodeMCU-v2,-v3) - nächste Seite: [Studien](/Myrgued/sensor-instructions/wiki/Studien)  
   
 [AM2302] (https://github.com/opendata-stuttgart/meta/blob/master/files/AM2302.pdf) (entspricht DHT22)  
 [DHT22] (https://github.com/opendata-stuttgart/meta/blob/master/files/DHT22.pdf)  

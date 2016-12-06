@@ -21,7 +21,7 @@
 Github:
 * Generelles code repository für Projekte: https://github.com/opendata-stuttgart/
 * Meta für Issues zum Feinstaubprojekt https://github.com/opendata-stuttgart/meta/issues
-* Opendata Wiki, Links zu Protokollen: https://github.com/opendata-stuttgart/meta/wiki
+* Opendata Wiki, Links zu Protokollen: https://github.com/Myrgued/sensor-instructions/wiki
 * Sensors-software: https://github.com/opendata-stuttgart/sensors-software
 
 

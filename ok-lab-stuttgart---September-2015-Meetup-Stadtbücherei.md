@@ -5,7 +5,7 @@
 ## hardware-meetup vor 2 wochen
 
 alles was noch zu tun ist
-https://github.com/opendata-stuttgart/meta/wiki/OK-Lab-Stuttgart-Hardware-Meeting-September-2015
+https://github.com/Myrgued/sensor-instructions/wiki/OK-Lab-Stuttgart-Hardware-Meeting-September-2015
 
 ## Feinstaubappliance
 

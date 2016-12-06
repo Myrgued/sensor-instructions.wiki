@@ -19,7 +19,7 @@ mfandreas stellt vor:
 Zwischenzeitlich sind nochmal 2 Gäste gekommen.
 
 * Die verschiedenen ESP-Versionen haben alle den gleichen Chip verbaut, sind aber auf unterschiedlichen Boards verbaut, die unterschiedlich viele Pins rausgeführt haben.
-* Allgemeine Infos, die Namen der Sensoren etc gibts hier: https://github.com/opendata-stuttgart/meta/wiki
+* Allgemeine Infos, die Namen der Sensoren etc gibts hier: https://github.com/Myrgued/sensor-instructions/wiki
 
 Demos durch asmaps:
 * asmaps stellt seinen Temperatur und Luftfeuchtigkeits-Node vor und zeigt wie es Dinge tut und auf die API pushed
