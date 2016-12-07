@@ -10,5 +10,5 @@
 * [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
 * [NodeMCU pin-outs v2, v3] (/Myrgued/sensor-instructions/wiki/Pinouts-NodeMCU-v2,-v3)
 * [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Datenbl%C3%A4tter-Spezifikationen)
-* [Research studies] (/Myrgued/sensor-instructions/wiki/Studien)
-* [Similar projects] (/Myrgued/sensor-instructions/wiki/%C3%A4hnliche-Projekte)
+* [Research studies] (/Myrgued/sensor-instructions/wiki/Research-studies)
+* [Similar projects] (/Myrgued/sensor-instructions/wiki/Similar-projects)
