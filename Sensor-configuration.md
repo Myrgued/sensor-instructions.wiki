@@ -54,9 +54,9 @@ The access data for the Wi-Fi can be entered there. The remaining fields configu
 1 -- "SDS Sensor (0/1) ?"<br>
 0 -- "BMP Sensor (0/1) ?"<br>
 1 -- "Auto-Update (0/1) ?"<br>
-0 -- "Display (0/1) ?"<br> -- Display installed? <br>
+0 -- "Display (0/1) ?" -- Display installed? <br>
 3 -- "Debug output (0-5) ?"<br>
-0 -- "Senden an eigene API (0/1)?"<br> -- Send to your own API? <br>
+0 -- "Senden an eigene API (0/1)?" -- Send to your own API? <br>
 
 
 ### Source code
