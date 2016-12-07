@@ -1,9 +1,9 @@
 previous page: [Assembly (individual parts)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)) - next page: [Data base entry](/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)  
 
-[Your sensor is already programmed?](#per-wificonfig)  
-[Want to flash the NodeMCU by yourself?](#im-software-sourcecode)  
-[Delete configuration](#löschen-der-konfiguration)  
-[Configuration's schema](#ablaufschema-der-konfiguration)
+[Your sensor is programmed already?](#wificonfig)  
+[Want to flash the NodeMCU by yourself?](#source-code)  
+[Delete configuration](#delete-configuration)  
+[Configuration's schema](#configuration-schema)
 
 ### WifiConfig
 [PC / notebook (Windows)](#auf-pc--notebook-windows)  
@@ -82,6 +82,6 @@ II. Delete configuration
 * In the menu select Tools -> ESP8266 Sketch Data upload, confirm the message that no data was found (Yes / Yes)
 * The IDE should now write data to the ESP8266. If an error message appears, repeat the process. If necessary, press the flash button again.
 
-### Configuration's schema
+### Configuration schema
 ![Configuration's schema](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/wificonfig_schema.png)
 
