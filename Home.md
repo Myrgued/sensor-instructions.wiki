@@ -2,7 +2,7 @@ next page: [Bezugsquellen Einzelteile](/Myrgued/sensor-instructions/wiki/Bezugsq
 
 # Goal
 
-Our goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the PM load of our environment. The sensor sends its measured values every 60 seconds to a server via "Freifunk" or any other WiFi. 
+Our goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the environmental PM load. The sensor sends its measured values every 60 seconds to a server via "Freifunk" or any other WiFi. 
 Project website (in German): http://luftdaten.info/
   
 # Content 
