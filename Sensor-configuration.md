@@ -1,7 +1,7 @@
 previous page: [Assembly (individual parts)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)) - next page: [Data base entry](/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)  
 
 [Your sensor is programmed already?](#wificonfig)  
-[Want to flash the NodeMCU by yourself?](#source-code)  
+[You would like to flash the NodeMCU by yourself?](#source-code)  
 [Delete configuration](#delete-configuration)  
 [Configuration schema](#configuration-schema)
 
