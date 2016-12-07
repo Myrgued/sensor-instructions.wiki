@@ -1,5 +1,4 @@
-# Seiten
-
+# Pages
 * [Wiki home] (/Myrgued/sensor-instructions/wiki)
 * [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy)  
 * [Loading firmware] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
