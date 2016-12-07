@@ -1,4 +1,4 @@
-vorherige Seite: [Sensor-Konfiguration](/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren) - nächste Seite: [Links (Grafiken, Sensor-Infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos))  
+previous page: [Sensor configuration](/Myrgued/sensor-instructions/wiki/Sensor-configuration) - nächste Seite: [Links (Grafiken, Sensor-Infos)](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))  
 
 ## Eintrag in unsere Datenbank
 
