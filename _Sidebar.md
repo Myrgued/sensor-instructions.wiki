@@ -1,11 +1,11 @@
 # Seiten
 
 * [Wiki home] (/Myrgued/sensor-instructions/wiki)
-* [Where to buy] (/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)  
+* [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy)  
 * [Loading firmware] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
 * [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
 * [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-* [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren)
+* [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Sensor-configuration)
 * [Data base entry] (/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)
 * [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos)) 
 * [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
