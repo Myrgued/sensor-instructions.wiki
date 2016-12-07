@@ -6,7 +6,6 @@ previous page: [Assembly (individual parts)](/Myrgued/sensor-instructions/wiki/Z
 [Configuration's schema](#ablaufschema-der-konfiguration)
 
 ### WifiConfig
-  
 [PC / notebook (Windows)](#auf-pc--notebook-windows)  
 [PC / notebook (MacOS)](#auf-pc--notebook-macos)  
 [Mobile phone (Android)](#mit-dem-handy-android)  
@@ -32,36 +31,35 @@ Carry out the following steps:
 * After a connection has been established, a window with the sensor's configuration page should automatically open. Configure the sensor, save configuration.
   
 #### Mobile phone (Android)
- 
-Via status bar: 
+Via status bar: <br>
 ![Android Wi-Fi via task bar](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Auswahl%201.png)  
   
-Settings -> Wi-Fi  
+Settings -> Wi-Fi <br>
 ![Android via Settings -> Wi-Fi](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Auswahl%202.png)  
   
-After connecting to Wi-Fi, the configuration page in the browser can be opened via the address http://192.168.4.1/. You should see the following page, which also shows the chipID (record now for the entry in the database): 
+After connecting to Wi-Fi, the configuration page in the browser can be opened via the address http://192.168.4.1/. You should see the following page, which also shows the chipID (record now for the entry in the database): <br>
 ![WifiConfig](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Startbild%20WLAN%20Config.png) 
  
-After clicking "Config Wi-Fi" it may take a moment (searching for available networks), then the following page should be opened:
+After clicking "Config Wi-Fi" it may take a moment (searching for available networks), then the following page should be opened: <br>
 ![Configuration sensor](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Konfiguration%20Sensor.png)  
 
 The access data for the Wi-Fi can be entered there. The remaining fields configure the built-in sensors and should not be filled out. Empty fields retain the preconfigured default values. After saving the configuration, the sensor then connects to the entered Wi-Fi.
-###  Recommended presets are (with SDS011 and DHT sensor):
-1 "Senden an luftdaten.info (0/1) ?"<br>
-1 "Senden an madavi.de (0/1) ?"<br>
-0 "Seriell als CSV (0/1) ?"<br>
-1 "DHT Sensor (0/1) ?"<br>
-0 "PPD42NS Sensor (0/1) ?"<br>
-1 "SDS Sensor (0/1) ?"<br>
-0 "BMP Sensor (0/1) ?"<br>
-1 "Auto-Update (0/1) ?"<br>
-0 "Display (0/1) ?"<br>
-3 "Debug output (0-5) ?"<br>
-0 "Senden an eigene API (0/1)?"<br>
+
+###  Recommended presets (with SDS011 and DHT sensors):
+1 -- "Senden an luftdaten.info (0/1) ?"<br>
+1 -- "Senden an madavi.de (0/1) ?"<br>
+0 -- "Seriell als CSV (0/1) ?"<br>
+1 -- "DHT Sensor (0/1) ?"<br>
+0 -- "PPD42NS Sensor (0/1) ?"<br>
+1 -- "SDS Sensor (0/1) ?"<br>
+0 -- "BMP Sensor (0/1) ?"<br>
+1 -- "Auto-Update (0/1) ?"<br>
+0 -- "Display (0/1) ?"<br>
+3 -- "Debug output (0-5) ?"<br>
+0 -- "Senden an eigene API (0/1)?"<br>
 
 
-### In the source code  
-  
+### Source code
 Parameters for Wi-Fi access as well as sensors can be configured in the ext_def.h file. Parameter names should actually be self-explanatory.
 
 Default is:
@@ -70,10 +68,9 @@ Default is:
 - Read PM sensor SDS011 (SDS_READ) and temperature sensor DHT22 (DHT_READ)
 
 
-### Delete configuration 
-  
+### Delete configuration
 If the configuration has to be reset, please perform the following steps:
-  
+
 I. Installation [ESP8266 filesystem uploader] (https://github.com/esp8266/arduino-esp8266fs-plugin)
 * Download plugin from https://github.com/esp8266/arduino-esp8266fs-plugin/releases/tag/0.2.0
 * Extract to <home_dir>/Arduino/tools/ESP8266FS/tool/esp8266fs.jar, the directories under Arduino may have to be created.
@@ -85,7 +82,6 @@ II. Delete configuration
 * In the menu select Tools -> ESP8266 Sketch Data upload, confirm the message that no data was found (Yes / Yes)
 * The IDE should now write data to the ESP8266. If an error message appears, repeat the process. If necessary, press the flash button again.
 
-### Configuration's schema  
-
+### Configuration's schema
 ![Configuration's schema](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/wificonfig_schema.png)
 
