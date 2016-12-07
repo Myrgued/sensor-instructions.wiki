@@ -3,7 +3,7 @@ previous page: [Assembly (individual parts)](/Myrgued/sensor-instructions/wiki/Z
 [Your sensor is programmed already?](#wificonfig)  
 [Want to flash the NodeMCU by yourself?](#source-code)  
 [Delete configuration](#delete-configuration)  
-[Configuration's schema](#configuration-schema)
+[Configuration schema](#configuration-schema)
 
 ### WifiConfig
 [PC / notebook (Windows)](#auf-pc--notebook-windows)  
