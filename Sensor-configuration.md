@@ -46,17 +46,17 @@ After clicking "Config Wi-Fi" it may take a moment (searching for available netw
 The access data for the Wi-Fi can be entered there. The remaining fields configure the built-in sensors and should not be filled out. Empty fields retain the preconfigured default values. After saving the configuration, the sensor then connects to the entered Wi-Fi.
 
 ###  Recommended presets (with SDS011 and DHT sensors):
-1 -- "Senden an luftdaten.info (0/1) ?"<br>
-1 -- "Senden an madavi.de (0/1) ?"<br>
-0 -- "Seriell als CSV (0/1) ?"<br>
-1 -- "DHT Sensor (0/1) ?"<br>
-0 -- "PPD42NS Sensor (0/1) ?"<br>
+1 -- "Senden an luftdaten.info (0/1) ?" -- Send to luftdaten.info API? <br>
+1 -- "Senden an madavi.de (0/1) ?" -- Send to madavi.de API? <br>
+0 -- "Seriell als CSV (0/1) ?" -- Generate serial csv? <br>
+1 -- "DHT Sensor (0/1) ?" <br>
+0 -- "PPD42NS Sensor (0/1) ?" <br>
 1 -- "SDS Sensor (0/1) ?"<br>
 0 -- "BMP Sensor (0/1) ?"<br>
 1 -- "Auto-Update (0/1) ?"<br>
-0 -- "Display (0/1) ?"<br>
+0 -- "Display (0/1) ?"<br> -- Display installed? <br>
 3 -- "Debug output (0-5) ?"<br>
-0 -- "Senden an eigene API (0/1)?"<br>
+0 -- "Senden an eigene API (0/1)?"<br> -- Send to your own API? <br>
 
 
 ### Source code
