@@ -3,8 +3,6 @@ next page: [Where to buy](/Myrgued/sensor-instructions/wiki/Where-to-buy)
 # Goal
 
 The goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the environmental PM load. Our DIY sensor is affordable, easy to assemble, and comes with a preconfigured firmware. Once activated, it sends measured values every 60 seconds to a server via "Freifunk" (https://freifunk.net/en/) or any other WiFi. [Maps, graphics and csv of the data.](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
-
-More infos (in German): http://luftdaten.info/
   
 # Content 
 
