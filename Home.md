@@ -2,21 +2,22 @@ next page: [Bezugsquellen Einzelteile](/Myrgued/sensor-instructions/wiki/Bezugsq
 
 # Goal
 
-Our goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the PM load of our environment. The sensor sends its measured values every 60 seconds to a server via "Freifunk" or any other WiFi. Project website (in German): http://luftdaten.info/
+Our goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the PM load of our environment. The sensor sends its measured values every 60 seconds to a server via "Freifunk" or any other WiFi. 
+Project website (in German): http://luftdaten.info/
   
 # Content 
 
-* [Sources of supply] (/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)  
+* [Where to buy] (/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)  
 * [Loading firmware] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
-* [Assembly of parts (Wiring)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
-* [Assembly of parts (Individual parts)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
+* [Assembly of parts (wiring)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
+* [Assembly of parts (individual parts)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
 * [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren)
 * [Data base entry] (/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)
-* [Links (Grafiken, Sensor-Infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos))
+* [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos))
 * [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
-* [NodeMCU Pinouts v2, v3] (/Myrgued/sensor-instructions/wiki/Pinouts-NodeMCU-v2,-v3)
+* [NodeMCU pin-outs v2, v3] (/Myrgued/sensor-instructions/wiki/Pinouts-NodeMCU-v2,-v3)
 * [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Datenbl%C3%A4tter-Spezifikationen)
-* [Studies] (/Myrgued/sensor-instructions/wiki/Studien)
+* [Research studies] (/Myrgued/sensor-instructions/wiki/Studien)
 * [Similar projects] (/Myrgued/sensor-instructions/wiki/%C3%A4hnliche-Projekte)
 
 # Status
