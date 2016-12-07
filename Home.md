@@ -3,9 +3,11 @@ next page: [Where to buy](/Myrgued/sensor-instructions/wiki/Where-to-buy)
 # About this wiki
 This is a translation of https://github.com/opendata-stuttgart/meta/wiki, a citizen science project located in Stuttgart, run by Stuttgart Open Knowledge Lab.
 
+
 # Goal
 The goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the environmental PM load. Our DIY sensor is affordable, easy to assemble, and comes with a preconfigured firmware. Once activated, it sends measured values every 60 seconds to a server via "Freifunk" (https://freifunk.net/en/) or any other WiFi. [Maps, graphics and csv of the sensor's data.](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
-  
+
+
 # Content 
 * [Where to buy] (/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)  
 * [Loading firmware] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
@@ -20,8 +22,10 @@ The goal is to build up a sensor network for measuring particulate matter (PM10.
 * [Research studies] (/Myrgued/sensor-instructions/wiki/Studien)
 * [Similar projects] (/Myrgued/sensor-instructions/wiki/%C3%A4hnliche-Projekte)
 
+
 # Status
 https://github.com/opendata-stuttgart/meta/issues
+
 
 # Required electronics
 * ESP8266 (WiFi, processor)  
@@ -31,10 +35,12 @@ https://github.com/opendata-stuttgart/meta/issues
 * Voltage control (3.3V & 5V)
 * Bits and pieces (wires, plugs, breadboard...)
 
+
 # Optionally
 * DHT22/SHTxx (temperature, humidity)
 * BMP180 (barometric pressure, temperature, altitude)
 * MQ135 (gas sensor for CO2 etc.)
+
 
 # For programming
 * FTDI (3.3V/5V, source: USB & serial)
