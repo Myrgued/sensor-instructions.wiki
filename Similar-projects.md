@@ -1,22 +1,21 @@
-vorherige Seite: [Studien](/Myrgued/sensor-instructions/wiki/Studien)  
+previous page: [Studien](/Myrgued/sensor-instructions/wiki/Research-studies)  
   
-Liste ähnlicher Projekte zur Messung der Luftbelastung  
+Similar projects measuring air quality  
   
 **AirBeam:**  
-* Projekt basiert auf Aircasting http://aircasting.org/  
-* Android App http://aircasting.org/
+* Based on Aircasting http://aircasting.org/  
+* Android app http://aircasting.org/
 * Sensor box: https://github.com/vitiral/Airbeam
-* Feinstaub-Sensor arbeitet ähnlich wie der PPD42NS  
-  
+* PM sensor similar to PPD42NS  
   
 **AtmoTube**  
 * https://atmotube.com/
-* misst VOC (flüchtige organische Verbindungen), keine genaue Angabe welche  
-* wie steht es mit der Genauigkeit (beim angegebenen Preis), siehe dazu die Angaben zu entsprechenden Sensoren für Arduino und Co.  
+* Measures VOC (volatile organic compounds), no exact details which ones
+* How about accuracy (at the indicated price)? See corresponding sensors for Arduino and others
   
 **TimeLab ADEM**
 * http://ik-adem.be
-* Projekt in Gent
-* Ziel war/ist die Messung der Feinstaubbelastung unterwegs mit dem Fahrrad
-* Sensor PPD42NS
+* Project located in Gent
+* Goal: measuring of particulate matter on the fly at a bike
+* Sensor: PPD42NS
    
