@@ -37,7 +37,7 @@ Via status bar: <br>
 Settings -> Wi-Fi <br>
 ![Android via Settings -> Wi-Fi](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Auswahl%202.png)  
   
-After connecting to Wi-Fi, the configuration page in the browser can be opened via the address http://192.168.4.1/. You should see the following page, which also shows the chipID (record now for the entry in the database): <br>
+After connecting to Wi-Fi, the configuration page in the browser can be opened via http://192.168.4.1/. You should see the following page, which also shows the chipID (record now for the entry in our data base): <br>
 ![WifiConfig](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Startbild%20WLAN%20Config.png) 
  
 After clicking "Config Wi-Fi" it may take a moment (searching for available networks), then the following page should be opened: <br>
