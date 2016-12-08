@@ -1,43 +1,31 @@
-vorherige Seite: [Bezugsquellen Einzelteile](/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile) - nächste Seite: [Zusammenbau der Komponenten (Schaltung)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
 
-## Firmware einspielen und Konfig löschen
-  
-Variante 1:
+(/ Myrgued / sensor-instructions / wiki / Reference Source Items) - next page: [Myrgued / sensor-instructions / wiki / Assembling Components Circuit))
 
-* Arduino IDE unter <https://www.arduino.cc/en/Main/Software> downloaden und installieren.  
+## Installing firmware and deleting configuration
   
-* Erweiterung für ESP8266 installieren. Anleitung unter <https://github.com/esp8266/Arduino>.  
-  
-* Die Dateien der zu installierenden Firmware-Version (aktuell: <https://github.com/opendata-stuttgart/sensors-software/tree/master/esp8266-arduino/ppd42ns-wificonfig-ppd-sds-dht>) in ein Verzeichnis kopieren. Achtung, Github zeigt im Browser zunächst eine HTML-Version an, zuerst oben rechts über dem Sourcecode auf "Raw" klicken, dann das Ergebnis speichern.  
-  
-* Alle in der Readme.md aufgelisteten Bibliotheken installieren, dabei auf die angegebenen Versionen achten.  
-  
-* Die Datei ext_def.h an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
-  
-* Nach einem Neustart der IDE sollte sich die INO-Datei ohne Fehlermeldung auf die NodeMCU hochladen lassen.  
-  
-  
-  
-Variante 2:
+Variant 1:
+* Download and install Arduino IDE at https://www.arduino.cc/en/Main/Software.
+* Install extension for ESP8266. Instructions at https://github.com/esp8266/Arduino.
+* The files of the firmware version to be installed (currently: https://github.com/opendata-stuttgart/sensors-software/tree/master/esp8266-arduino/ppd42ns-wificonfig-ppd-sds-dht) Copy the directory. Caution, Github first displays an HTML version in the browser. First, click on "Raw" in the top right above the source code, then save the result.
+* Install all libraries listed in Readme.md, paying attention to the specified versions.
+* Customize the ext_def.h to your own requirements (Wi-Fi settings, sensors, where to put the data...)
+* After restarting the IDE, the INO file should be uploaded to the NodeMCU without error.
 
-* Installation der Arduino IDE und der Erweiterterung für ESP8266 wie oben.
+Variant 2:
+* Install the Arduino IDE and enhancement for ESP8266 as above.
+* Download the firmware version of <https://www.madavi.de/sensor/update/data/latest.bin>  
+* Open the command line (Windows) or a terminal (Linux / MacOS)
+* Windows:% USERPROFILE% \ AppData \ Local \ Arduino15 \ packages \ esp8266 \ tools \ esptool \ 0.4.8 \ esptool.exe -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf _path_to_downloaded_firmwarefile_ (the port behind ' -cp 'must be adapted if necessary)
+* Linux / MacOS: ~ / Library / Arduino15 / packages / esp8266 / tools / esptool / 0.4.8 / esptool -vd -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf _path_to_downloaded_firmwarefile_ (the port behind '-cp' must be adjusted if necessary). For Linux (MacOS untested, possibly with path matching), there is a script in [sensors-software / utils / flash /] (https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash ), Which can also delete the configuration (see below).
 
-* Download der fertig übersetzten Firmware von <https://www.madavi.de/sensor/update/data/latest.bin>  
-  
-* Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen  
-  
-* Windows: %USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.8\esptool.exe -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf _Pfad_zur_heruntergeladenen_Firmwaredatei_ (der Port hinter '-cp' muss gegebenenfalls angepasst werden)  
-  
-* Linux/MacOS: ~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.8/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf _Pfad_zur_heruntergeladenen_Firmwaredatei_ (der Port hinter '-cp' muss gegebenenfalls angepasst werden). Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es ein script in [sensors-software/utils/flash/](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash), das auch die Konfiguration löschen kann (s.u.).
+* The appropriate port is learned, for example, by connecting the NodeMCU to the desired port and then starting the Arduino IDE. Under 'Tools -> Port' the available port can be seen, usually the port with the NodeMCU is quite easy to recognize. Then close the IDE again because otherwise this port is blocked.
 
-* Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
+Deleting the configuration:
+  
+Variant 1:
 
-Löschen der Konfiguration:  
+Via the Arduino IDE, the stored configuration can be deleted with the plugin ["ESP8266 Sketch data upload"] (https://github.com/esp8266/arduino-esp8266fs-plugin). Install the plugin according to instructions. When you run the plugin, a message stating that the data directory is empty and whether you want to upload an empty SPIFFS image. Answer this message with "Yes". The upload of the 3 MB can then take some time. When the upload is finished, the NodeMCU can be restarted.
   
-Variante 1:  
-
-Über die Arduino IDE lässt sich die gespeicherte Konfiguration mit dem Plugin ["ESP8266 Sketch data upload"] (https://github.com/esp8266/arduino-esp8266fs-plugin) löschen. Das Plugin nach Anleitung installieren. Beim Ausführen des Plugins kommt eine Meldung, dass das Daten-Verzeichnis leer ist, und ob man ein leeres SPIFFS Image hochladen möchte. Diese Meldung mit "Ja" beantworten. Der Upload der 3 MB kann dann etwas dauern. Wenn der Upload fertig ist, kann die NodeMCU neu gestartet werden.  
+Variant 2:
   
-Variante 2:  
-  
-Das Vorgehen entspricht Variante 2 des Firmware einspielens. Als "Firmware"-Datei die Datei [ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin] (https://github.com/opendata-stuttgart/sensors-software/raw/master/esp8266-arduino/ppd42ns-wificonfig-ppd-sds-dht/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) herunterladen. Der Aufruf des esptool muss dann geändert werden bei "-ca 0x00000" auf "-ca 0x100000" und der Pfad zur "Firmware"-Datei auf den eben erfolgten Download. Implementiert im (Linux/bash-)script unter [sensors-software/utils/flash/](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+The procedure corresponds to variant 2 of the firmware import. As a "firmware" file, the file [ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin] (https://github.com/opendata-stuttgart/sensors-software/raw/master/esp8266-arduino/ppd42ns- Wificonfig-ppd-sds-dht / ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin). The call of the esptool must then be changed to "-ca 0x00000" to "-ca 0x100000" and the path to the "firmware" file to the downloaded download. Implemented in (Linux / bash-) script under [sensors-software / utils / flash /] (https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
