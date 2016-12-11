@@ -5,7 +5,7 @@ This is a translation of https://github.com/opendata-stuttgart/meta/wiki, a citi
 
 
 # Goal
-The goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the environmental PM load. Our DIY sensor is affordable, easy to assemble, and comes with a preconfigured firmware. Once activated, it sends measured values every 60 seconds to a server via "Freifunk" (https://freifunk.net/en/) or any other Wi-Fi. [Maps, graphics and csv of the sensor's data.](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
+The goal is to build up a sensor network for measuring particulate matter (PM10.0/2.5) in order to obtain a better data coverage of the environmental PM load. This DIY sensor is affordable, easy to assemble, and comes with a preconfigured firmware. Once activated, it sends measured values every 60 seconds to a server via "Freifunk" (https://freifunk.net/en/) or any other Wi-Fi. [Maps, graphics and csv of the sensor's data.](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
 
 
 # Content 
