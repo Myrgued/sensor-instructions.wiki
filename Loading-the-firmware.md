@@ -1,5 +1,5 @@
 previous page: [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy) - next page: [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring))
-
+##
 ## Installing the firmware, deleting the configuration
   
 How to do it I:
