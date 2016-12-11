@@ -5,7 +5,7 @@
 * [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring))  
 * [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts))
 * [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Sensor-configuration)
-* [Data base entry] (/Myrgued/sensor-instructions/wiki/Database-entry)
+* [Database entry] (/Myrgued/sensor-instructions/wiki/Database-entry)
 * [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
 * [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
 * [NodeMCU pin-outs v2, v3] (/Myrgued/sensor-instructions/wiki/NodeMCU-pin-outs-v2,-v3)
