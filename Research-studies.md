@@ -1,4 +1,4 @@
-previous page: [Datasheets, specifications](/Myrgued/sensor-instructions/wiki/Datenbl%C3%A4tter-Spezifikationen) - next page: [Similar projects](/Myrgued/sensor-instructions/wiki/Similar-projects)  
+previous page: [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Data-sheets,-specifications) - next page: [Similar projects] (/Myrgued/sensor-instructions/wiki/Similar-projects) 
 
 [Laboratory evaluation of the Shinyei PPD42NS low-cost particulate matter sensor] (/opendata-stuttgart/meta/blob/master/files/journal.pone.0137789.pdf), E. Austin, I. Novosselov, E.Seto, M.G. Yost, PLoS ONE 10(9): e0137789. doi:10.1371/journal. pone.0137789, 2015  
   
