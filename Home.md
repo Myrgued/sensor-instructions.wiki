@@ -9,18 +9,18 @@ The goal is to build up a sensor network for measuring particulate matter (PM10.
 
 
 # Content 
-* [Where to buy] (/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile)  
-* [Loading firmware] (/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
-* [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
-* [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-* [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren)
-* [Data base entry] (/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank)
-* [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(Grafiken,-Sensor-Infos))
+* [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy)  
+* [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading-the-firmware)
+* [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring))  
+* [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts))
+* [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Sensor-configuration)
+* [Data base entry] (/Myrgued/sensor-instructions/wiki/Database-entry)
+* [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
 * [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
-* [NodeMCU pin-outs v2, v3] (/Myrgued/sensor-instructions/wiki/Pinouts-NodeMCU-v2,-v3)
-* [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Datenbl%C3%A4tter-Spezifikationen)
-* [Research studies] (/Myrgued/sensor-instructions/wiki/Studien)
-* [Similar projects] (/Myrgued/sensor-instructions/wiki/%C3%A4hnliche-Projekte)
+* [NodeMCU pin-outs v2, v3] (/Myrgued/sensor-instructions/wiki/NodeMCU-pin-outs-v2,-v3)
+* [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Data-sheets,-specifications)
+* [Research studies] (/Myrgued/sensor-instructions/wiki/Research-studies)
+* [Similar projects] (/Myrgued/sensor-instructions/wiki/Similar-projects)
 
 
 # Status
