@@ -1,4 +1,4 @@
-vorherige Seite: [Eintrag in der Datenbank](/Myrgued/sensor-instructions/wiki/Eintrag-in-unsere-Datenbank) - nächste Seite: [APIs](/Myrgued/sensor-instructions/wiki/APIs)  
+previous page: [Database entry] (/Myrgued/sensor-instructions/wiki/Database-entry) - next page: [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
   
 ###Seiten des Projekts  
 Offizielle Projekt-Homepage: (http://luftdaten.info)  
