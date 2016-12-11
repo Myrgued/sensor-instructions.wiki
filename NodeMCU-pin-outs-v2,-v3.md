@@ -1,4 +1,4 @@
-vorherige Seite: [APIs](/Myrgued/sensor-instructions/wiki/APIs) - nächste Seite: [Datenblätter, Spezifikationen](/Myrgued/sensor-instructions/wiki/Datenbl%C3%A4tter-Spezifikationen)  
+previous page: [APIs] (/Myrgued/sensor-instructions/wiki/APIs) - next page: [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Data-sheets,-specifications)
 
 **Ergänzung zum Pinout:**  
 Bei den NodeMCUs v3 steht VIN wirklich als Eingang. Dort kann die NodeMCU mit 5V versorgt werden. Es ist nicht mehr möglich, dort die Spannung des USB-Anschlusses abzufassen, wie dies noch bei Version 2 möglich war. Für unser Projekt ist daher die 5V-Leitung des Sensors (PPD42NS oder SDS011) an VU (direkt neben dem aufgelöteten ESP8266) anzuschließen.  
