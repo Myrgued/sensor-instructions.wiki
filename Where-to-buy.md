@@ -2,7 +2,7 @@ previous page: [Home](/Myrgued/sensor-instructions/wiki) - next page: [Loading t
 ##
 If you donated to one of the sensors on BetterPlace.de, please contact us or visit us at one of our meetings at [shackspace] (http://shackspace.de) every 2nd Tuesday of the month. For all others we recommend the links below to order all electronic parts via AliExpress.
   
-###Hardware you need to get started
+###Hardware you need to get started:
 
 **Power supply USB**, 5V (please, do not chose the cheapest one)
 
