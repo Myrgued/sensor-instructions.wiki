@@ -1,6 +1,6 @@
 previous page: [Research studies] (/Myrgued/sensor-instructions/wiki/Research-studies)  
   
-Similar projects measuring air quality:
+Similar projects with a focus on measuring air quality:
   
 **AirBeam**  
 * Based on Aircasting http://aircasting.org/  
@@ -10,7 +10,7 @@ Similar projects measuring air quality:
   
 **AtmoTube**  
 * https://atmotube.com/
-* Measures VOC (volatile organic compounds), no exact details which ones
+* Measures VOC (volatile organic compounds), no details known
 * How about accuracy (at the indicated price)? See corresponding sensors for Arduino and others
   
 **TimeLab ADEM**
