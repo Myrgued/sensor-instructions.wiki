@@ -11,7 +11,7 @@ Apparently, the originally delivered firmware switches to one of the pins D1 or 
 Optionally (works better): DHT22-pin1 (+) also to 5V (VU to ESP), e.g. with double male Dupont wire on VU Dupont socket rear (next to the wire, it's tight and thus can be difficult).
 
 ### Connecting SDS011  
-Pins are numbered from RIGHT to LEFT, when connecting, make sure, that wires are really plugged into the pins, since most Dupont wires also fit in between:
+Pins are numbered from RIGHT to LEFT, when connecting, make sure, that wires are really plugged into the pins, since most Dupont wires also fit in between:<br>
 SDS011 Pin 1 -> Pin D1 / GPIO5  
 SDS011 Pin 2 -> Pin D2 / GPIO4  
 SDS011 Pin 3 -> GND  
@@ -21,7 +21,7 @@ SDS011 Pin 6 -> unused
 SDS011 Pin 7 -> unused  
   
 ### Connecting DHT22  
-Pins are numbered from LEFT to RIGHT, front is the "grid":  
+Pins are numbered from LEFT to RIGHT, front is the "grid":<br>
 DHT22 Pin 1 -> Pin 3V3 (3.3V)  
 DHT22 Pin 2 -> Pin D7 (GPIO13)  
 DHT22 Pin 3 -> unused  
@@ -30,7 +30,7 @@ DHT22 Pin 4 -> Pin GND
 ![Diagram PPD42NS and DHT22](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/files/nodemcu-v3-schaltplan.jpg)  
 
 ### Connecting PPD42NS  
-Pins are numbered from RIGHT to LEFT:  
+Pins are numbered from RIGHT to LEFT:<br> 
 PPD42NS Pin 1 => GND  
 PPD42NS Pin 2 => Pin D5 /GPIO14  
 PPD42NS Pin 3 => VU (NodeMCU v3) / VIN (NodeMCU v2)  
