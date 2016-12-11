@@ -1,43 +1,42 @@
 previous page: [Home](/Myrgued/sensor-instructions/wiki) - next page: [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading-the-firmware)
 ##
-Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie mit uns Kontakt auf () oder besuchen Sie uns bei einem unserer Treffen im [shackspace](http://shackspace.de) jeden 2. Dienstag im Monat.  
-Für alle anderen empfehlen wir die unten angegebenen Links zur Bestellung der Teile über AliExpress.  
+If you donated to one of the sensors on BetterPlace.de, please contact us or visit us at one of our meetings at [shackspace] (http://shackspace.de) every 2nd Tuesday of the month. For all others we recommend the links below to order all electronic parts via AliExpress.
   
-###Liste mit Hardware die man braucht um loszulegen (mit AliExpress-Links)  
+###Hardware you need to get started
 
-**Netzteil USB**, 5V (nicht das billigste nehmen)
+**Power supply USB**, 5V (please, do not chose the cheapest one)
 
-**Dupont-Kabel 4-adrig**, female-female, min. 20cm als Verbindung NodeMCU zu Sensor (kommt meistens als 20er oder 40er Variante, Rest wird gern genommen)
+**Dupont 4-wire cables**, female-female, min. 20 cm as connectors NodeMCU to sensor
 
-**NodeMCU** (ESP8266, CPU/WLAN)  
-Preis ca. 2,60 Euro (Stand 06.04.2016):  
-~~Preis ca. 3,00 Euro (Stand 06.04.2016):~~  
-~~Preis ca. 3,00 Euro (Stand 17.02.2016):~~  
+**NodeMCU** (ESP8266, CPU / Wi-Fi)  
+Price ca. 2,60 Euro (as at 06.04.2016):  
+~~Price ca. 3,00 Euro (as at 06.04.2016):~~  
+~~Price ca. 3,00 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3&CatId=400103  
   
-**SDS011** (**bevorzugter** Feinstaubsensor zum PPD42NS, teurer)  
-Preis ca. 23 Euro (Stand 06.04.2016):  
-~~Preis ca. 25 Euro (Stand 17.02.2016):~~  
+**SDS011** (**recommended** PM sensor instead of PPD42NS, more expensive)  
+Price ca. 23 Euro (as at 06.04.2016):  
+~~Price ca. 25 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=sds011&CatId=523  
   
-PPD42NS (**bisheriger** Staubsensor)  
-Preis ca. 9,70 Euro (Stand 25.07.2016):  
-~~Preis ca. 9,50 Euro~~ (Stand 06.04.2016):  
-~~Preis ca. 11 Euro (Stand 17.02.2016):~~  
+PPD42NS (**previous** PM sensor)  
+Price ca. 9,70 Euro (as at 25.07.2016):  
+~~Price ca. 9,50 Euro~~ (as at 06.04.2016):  
+~~Price ca. 11 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=ppd42ns&CatId=523  
 
-DHT22/AM2302 (Temperatur/Luftfeuchte, **freiwillig**)  
-Preis ca. 2,30 Euro (Stand 06.04.2016):  
-~~Preis ca. 2,30 Euro (Stand 17.02.2016):~~  
+DHT22 / AM2302 (temperature / humidity, **optionally**)  
+Price ca. 2,30 Euro (as at 06.04.2016):  
+~~Price ca. 2,30 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523  
   
-kleine Kabel, Käbelchen female-female, ca. 20cm oder wie ihr wollt </br>
-Beispiel: http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html
+Tiny wires female-female, ca. 20 cm or as you prefer </br>
+Example: http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html
 
-USB Kabel z.B: flach 2m Micro-USB: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
+USB wires, e.g.: flat 2 m micro-USB: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
 
-Steckernetzteil USB: 5V Spannungsversorgung für den kleinen Computer. Bitte nicht die günstigsten Modelle beschaffen, weil der Gleichrichter usw. Störungen auf die Schaltung gibt.
-Beispiel: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb
+Plug-in power supply USB: 5V power supply for the NodeMCU. Please do not chose the cheapest models, because rectifier etc. might interfere with the circuit.
+Example: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb
 
-Kabelbinder zur Befestigung der Platinen den Rohren und etwas Heißkleber oder Panzerband (Ducktape)
+Cable ties for fastening the boards to the tubes and some hot glue or tape.
   
