@@ -1,5 +1,5 @@
 previous page: [Sensor configuration](/Myrgued/sensor-instructions/wiki/Sensor-configuration) - next page: [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))  
-
+##
 In order to add your sensor to our database, we need some information. This information is intended for internal use only and will not be published. GPS data are rounded to a resolution of approx. 100 meter.
 
 * Sensor's chipID: see sensor's configuration, the number following "Feinstaubsensor" within the access point name
