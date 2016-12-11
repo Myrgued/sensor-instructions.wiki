@@ -1,8 +1,8 @@
 previous page: [Research studies] (/Myrgued/sensor-instructions/wiki/Research-studies)  
   
-Similar projects measuring air quality  
+Similar projects measuring air quality:
   
-**AirBeam:**  
+**AirBeam**  
 * Based on Aircasting http://aircasting.org/  
 * Android app http://aircasting.org/
 * Sensor box: https://github.com/vitiral/Airbeam
