@@ -8,6 +8,4 @@ In [Field calibrations of a low-cost aerosol sensor (Holstius)] (http://www.atmo
 [SDS011] (https://github.com/opendata-stuttgart/meta/blob/master/files/SDS011-V1.3.pdf)  
   
 ## Additional information  
-[Deconstruction PPD42] (/opendata-stuttgart/meta/blob/master/files/ShinyeiPPD42NS_Deconstruction_TracyAllen.pdf)  
-
-***
+[Deconstruction PPD42] (/opendata-stuttgart/meta/blob/master/files/ShinyeiPPD42NS_Deconstruction_TracyAllen.pdf)
