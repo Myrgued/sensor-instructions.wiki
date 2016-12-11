@@ -1,4 +1,4 @@
-previous page: [Bezugsquellen Einzelteile](/Myrgued/sensor-instructions/wiki/Bezugsquellen-Einzelteile) - next page: [Assembly (wiring)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
+previous page: [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy) - next page: [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring))
 
 ## Installing the firmware, deleting the configuration
   
