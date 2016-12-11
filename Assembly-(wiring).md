@@ -2,10 +2,9 @@ previous page: [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading
 ##
 For assembling the individual components Dupont wires with a length of approx. 20 cm are recommended (see ordering list).
  
-## IMPORTANT: <br>
-If SDS011 is used, you have to install the firmware before assembling!
+## Important: If SDS011 is used, you have to install the firmware before assembling!
   
-Apparently, the originally delivered firmware switches to one of the pins D1 or D2 5V, which can seriously damage the SDS011.
+Apparently, the originally delivered firmware switches to one of the pins D1 or D2 5V, which can cause damage to the SDS011.
   
 ![Diagram SDS011 and DHT22](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/files/nodemcu-v3-schaltplan-sds011.jpg)
 
