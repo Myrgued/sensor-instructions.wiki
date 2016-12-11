@@ -1,4 +1,4 @@
-vorherige Seite: [Zusammenbau der Komponenten (Schaltung)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Schaltung)) - nächste Seite: [Sensor-Konfiguration](/Myrgued/sensor-instructions/wiki/Konfiguration-der-Sensoren)  
+previous page: [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring)) - next page: [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Sensor-configuration)
   
 Diese Teile sollten vorhanden sein (hier mit DHT22):  
   
