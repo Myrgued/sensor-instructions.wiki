@@ -1,4 +1,4 @@
-previous page: [Studien](/Myrgued/sensor-instructions/wiki/Research-studies)  
+previous page: [Research studies] (/Myrgued/sensor-instructions/wiki/Research-studies)  
   
 Similar projects measuring air quality  
   
