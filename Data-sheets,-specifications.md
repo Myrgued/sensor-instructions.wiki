@@ -1,5 +1,5 @@
 previous page: [NodeMCU pin-outs v2, v3] (/Myrgued/sensor-instructions/wiki/NodeMCU-pin-outs-v2,-v3) - next page: [Research studies] (/Myrgued/sensor-instructions/wiki/Research-studies)
-  
+##
 [AM2302] (https://github.com/opendata-stuttgart/meta/blob/master/files/AM2302.pdf) (equivalent to DHT22)<br>
 [DHT22] (https://github.com/opendata-stuttgart/meta/blob/master/files/DHT22.pdf)<br>
 [SDS011] (https://github.com/opendata-stuttgart/meta/blob/master/files/SDS011-V1.3.pdf)<br>
