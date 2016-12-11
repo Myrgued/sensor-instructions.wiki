@@ -2,7 +2,7 @@ previous page: [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy) -
 ##
 ## Installing the firmware, deleting the configuration
   
-How to do it I:
+How to do it A:
 * Download and install the Arduino IDE at https://www.arduino.cc/en/Main/Software.
 * Install the plugin for ESP8266. Instructions at https://github.com/esp8266/Arduino.
 * The files of the firmware version to be installed (currently: https://github.com/opendata-stuttgart/sensors-software/tree/master/esp8266-arduino/ppd42ns-wificonfig-ppd-sds-dht) Copy the directory. Caution, Github first displays an HTML version in the browser. First, click on "Raw" in the top right above the source code, then save the result.
@@ -10,7 +10,7 @@ How to do it I:
 * Customize the ext_def.h to your own requirements (Wi-Fi settings, sensors, where to put the data...)
 * After restarting the IDE, the INO file should be uploaded to the NodeMCU without error.
 
-How to do it II:
+How to do it B:
 * Download and install the Arduino IDE and the plugin for ESP8266 as above.
 * Download our firmware version: https://www.madavi.de/sensor/update/data/latest.bin.  
 * Open the command line (Windows) or a terminal (Linux / MacOS)
@@ -20,8 +20,8 @@ How to do it II:
 
 Deleting the configuration:
 
-How to do it I:
+How to do it A:
 Via the Arduino IDE, the stored configuration can be deleted with the plugin ["ESP8266 Sketch data upload"] (https://github.com/esp8266/arduino-esp8266fs-plugin). Install the plugin according to the instructions. Once you run the plugin, a message appears, stating that the data directory is empty, asking whether you want to upload an empty SPIFFS image. Just click "Yes". The following upload of 3 MB may take some time. When finished, the NodeMCU can be restarted.
   
-How to do it II: 
+How to do it B: 
 The procedure corresponds to "How to do it I" of the firmware import. As a "firmware" file, the file [ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin] (https://github.com/opendata-stuttgart/sensors-software/raw/master/esp8266-arduino/ppd42ns-Wificonfig-ppd-sds-dht/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin). The call of the esptool must then be changed to "-ca 0x00000" to "-ca 0x100000" and the path to the "firmware" file to the downloaded download. Implemented in (Linux / bash-) script under [sensors-software/utils/flash/] (https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
