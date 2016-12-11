@@ -1,4 +1,4 @@
-vorherige Seite: [Firmware einspielen](/Myrgued/sensor-instructions/wiki/Firmware-einspielen) - nächste Seite: [Zusammenbau der Komponenten (Montage Einzelteile)](/Myrgued/sensor-instructions/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))  
+previous page: [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading-the-firmware) - next page: [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts)) 
   
 Für die Montage der einzelnen Komponenten empfehlen sich Dupont-Kabel mit ca. 20 cm Länge (siehe Bestellliste).
  
