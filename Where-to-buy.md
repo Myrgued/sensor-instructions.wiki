@@ -1,4 +1,4 @@
-vorherige Seite: [Home](/Myrgued/sensor-instructions/wiki) - nächste Seite: [Firmware einspielen](/Myrgued/sensor-instructions/wiki/Firmware-einspielen)
+previous page: [Home](/Myrgued/sensor-instructions/wiki) - next page: [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading-the-firmware)
   
 Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie mit uns Kontakt auf () oder besuchen Sie uns bei einem unserer Treffen im [shackspace](http://shackspace.de) jeden 2. Dienstag im Monat.  
 Für alle anderen empfehlen wir die unten angegebenen Links zur Bestellung der Teile über AliExpress.  
