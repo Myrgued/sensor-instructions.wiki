@@ -21,7 +21,7 @@ How to do it B:
 Deleting the configuration:
 
 How to do it A:
-Via the Arduino IDE, the stored configuration can be deleted with the plugin ["ESP8266 Sketch data upload"] (https://github.com/esp8266/arduino-esp8266fs-plugin). Install the plugin according to the instructions. Once you run the plugin, a message appears, stating that the data directory is empty, asking whether you want to upload an empty SPIFFS image. Just click "Yes". The following upload of 3 MB may take some time. When finished, the NodeMCU can be restarted.
+Via the Arduino IDE, the stored configuration can be deleted with the plugin [ESP8266 Sketch data upload] (https://github.com/esp8266/arduino-esp8266fs-plugin). Install the plugin according to the instructions. Once you run the plugin, a message appears, stating that the data directory is empty, asking whether you want to upload an empty SPIFFS image. Just click "Yes". The following upload of 3 MB may take some time. When finished, the NodeMCU can be restarted.
   
 How to do it B: 
 The procedure corresponds to "How to do it I" of the firmware import. As a "firmware" file, the file [ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin] (https://github.com/opendata-stuttgart/sensors-software/raw/master/esp8266-arduino/ppd42ns-Wificonfig-ppd-sds-dht/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin). The call of the esptool must then be changed to "-ca 0x00000" to "-ca 0x100000" and the path to the "firmware" file to the downloaded download. Implemented in (Linux / bash-) script under [sensors-software/utils/flash/] (https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
