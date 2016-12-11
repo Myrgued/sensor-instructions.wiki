@@ -6,11 +6,11 @@ These parts should be at hand (here with DHT22):
  
 Hook up SDS011 and DHT22 to NodeMCU:
 * After connecting the wires, it is best to fix them with some textile adhesive tape
-* Here also the DHT22 is connected to 5V, but the two Dumont wires have to be connected accordingly. Alternatively, the DHT22 can also be connected to 3.3V
+* In this picture the DHT22 is connected to 5V, but the two wires have to be connected accordingly, then. Alternatively, the DHT22 may also be connected to 3.3V.
   
 ![Hook up SDS011 and DHT22 to NodeMCU](/opendata-stuttgart/meta/raw/master/images/zusammenbau/2_-_Sensoren_an_NodeMCU_anschliessen.jpg)  
  
-Connect the NodeMCU and the SDS011 as shown with a cable tie, as tight as possible:
+Connect the NodeMCU and the SDS011 with a cable tie as shown, tighten:
   
 ![Connecting NodeMCU and SDS011](/opendata-stuttgart/meta/raw/master/images/zusammenbau/3_-_SDS011_und_NodeMCU_zusammensetzen.jpg)  
   
