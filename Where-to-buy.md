@@ -36,7 +36,7 @@ http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupon
 USB wires, e.g.: flat, 2 m, micro-USB   
 http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
 
-Plug-in power supply USB: 5V power supply for the NodeMCU. Please do not chose the cheapest models, because rectifier etc. might interfere with the circuit.   
+Plug-in power supply USB: 5V power supply for the NodeMCU. Please don't choose the cheapest model, because rectifier etc. might interfere with the circuit.   
 http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb
 
 Cable ties for fastening the boards to the tubes and some hot glue or tape.
