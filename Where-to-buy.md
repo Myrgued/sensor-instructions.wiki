@@ -4,7 +4,7 @@ If you donated to one of the sensors on BetterPlace.de, please contact us or vis
   
 ###Hardware you need to get started:
 
-**Power supply USB**, 5V (please, do not chose the cheapest one)
+**Power supply USB**, 5V (please, do not choose the cheapest one)
 
 **Dupont 4-wire cables**, female-female, min. 20 cm as connectors NodeMCU to sensor
 
@@ -14,18 +14,18 @@ Price ca. 2,60 Euro (as at 06.04.2016):
 ~~Price ca. 3,00 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3&CatId=400103  
   
-**SDS011** (**recommended** PM sensor instead of PPD42NS, more expensive)  
+**SDS011** (recommended PM sensor, more expensive than PPD42NS)  
 Price ca. 23 Euro (as at 06.04.2016):  
 ~~Price ca. 25 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=sds011&CatId=523  
   
-PPD42NS (**previous** PM sensor)  
+PPD42NS (previous PM sensor)  
 Price ca. 9,70 Euro (as at 25.07.2016):  
 ~~Price ca. 9,50 Euro~~ (as at 06.04.2016):  
 ~~Price ca. 11 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=ppd42ns&CatId=523  
 
-DHT22 / AM2302 (temperature / humidity, **optionally**)  
+DHT22 / AM2302 (temperature / humidity)  
 Price ca. 2,30 Euro (as at 06.04.2016):  
 ~~Price ca. 2,30 Euro (as at 17.02.2016):~~  
 http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523  
