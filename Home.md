@@ -16,7 +16,7 @@ The goal is to build up a sensor network for measuring particulate matter (PM10.
 * [Sensor configuration](/Myrgued/sensor-instructions/wiki/Sensor-configuration)
 * [Data base entry](/Myrgued/sensor-instructions/wiki/Database-entry)
 * [Links (graphics, sensor infos)](/Myrgued/sensor-instructions/wiki/Links-(graphics,-sensor-infos))
-* [APIs] (/Myrgued/sensor-instructions/wiki/APIs)
+* [APIs](/Myrgued/sensor-instructions/wiki/APIs)
 * [NodeMCU pin-outs v2, v3](/Myrgued/sensor-instructions/wiki/NodeMCU-pin-outs-v2,-v3)
 * [Data sheets, specifications](/Myrgued/sensor-instructions/wiki/Data-sheets,-specifications)
 * [Research studies](/Myrgued/sensor-instructions/wiki/Research-studies)
