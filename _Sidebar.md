@@ -1,5 +1,6 @@
 # Pages
-* [Wiki home] (/Myrgued/sensor-instructions/wiki)
+* [Wiki home](https://github.com/Myrgued/sensor-instructions/wiki)
+* [Wiki home](/Myrgued/sensor-instructions/wiki)
 * [Where to buy] (/Myrgued/sensor-instructions/wiki/Where-to-buy)  
 * [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading-the-firmware)
 * [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring))  
