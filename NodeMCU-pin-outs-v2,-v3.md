@@ -1,4 +1,4 @@
-previous page: [APIs] (/Myrgued/sensor-instructions/wiki/APIs) - next page: [Data sheets, specifications] (/Myrgued/sensor-instructions/wiki/Data-sheets,-specifications)
+previous page: [APIs] (/Myrgued/sensor-instructions/wiki/APIs) - next page: [Data sheets, specifications](/Myrgued/sensor-instructions/wiki/Data-sheets,-specifications)
 ##
 **Supplement:**<br>
 For the NodeMCUs v3, VIN is actually an input. The NodeMCU can be supplied with 5V. It is no longer possible to write the USB port's voltage, as it was with version 2. For our project, the sensor's 5V line (PPD42NS or SDS011) has to be connected to VU (next to soldered ESP8266).
