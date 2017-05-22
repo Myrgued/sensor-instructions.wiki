@@ -1,4 +1,4 @@
-previous page: [Loading the firmware] (/Myrgued/sensor-instructions/wiki/Loading-the-firmware) - next page: [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts)) 
+previous page: [Loading the firmware](/Myrgued/sensor-instructions/wiki/Loading-the-firmware) - next page: [Assembly (individual parts)](/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts)) 
 ##
  
 ## Important: If SDS011 is used, you have to install the firmware before assembling!
