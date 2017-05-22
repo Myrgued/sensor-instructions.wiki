@@ -1,4 +1,4 @@
-previous page: [Assembly (wiring)] (/Myrgued/sensor-instructions/wiki/Assembly-(wiring)) - next page: [Sensor configuration] (/Myrgued/sensor-instructions/wiki/Sensor-configuration)
+previous page: [Assembly (wiring)](/Myrgued/sensor-instructions/wiki/Assembly-(wiring)) - next page: [Sensor configuration](/Myrgued/sensor-instructions/wiki/Sensor-configuration)
 ##
 These parts should be at hand (here with DHT22): 
   
