@@ -1,4 +1,4 @@
-previous page: [Assembly (individual parts)] (/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts)) - next page: [Database entry] (/Myrgued/sensor-instructions/wiki/Database-entry) 
+previous page: [Assembly (individual parts)](/Myrgued/sensor-instructions/wiki/Assembly-(individual-parts)) - next page: [Database entry](/Myrgued/sensor-instructions/wiki/Database-entry) 
 ##
 [Your sensor is programmed already?](#wificonfig)  
 [You would like to flash the NodeMCU by yourself?](#source-code)  
@@ -71,7 +71,7 @@ Default is:
 ### Delete configuration
 If the configuration has to be reset, please perform the following steps:
 
-I. Installation [ESP8266 filesystem uploader] (https://github.com/esp8266/arduino-esp8266fs-plugin)
+I. Installation [ESP8266 filesystem uploader](https://github.com/esp8266/arduino-esp8266fs-plugin)
 * Download plugin from https://github.com/esp8266/arduino-esp8266fs-plugin/releases/tag/0.2.0
 * Extract to <home_dir>/Arduino/tools/ESP8266FS/tool/esp8266fs.jar, the directories under Arduino may have to be created.
 * Restart the Arduino IDE
